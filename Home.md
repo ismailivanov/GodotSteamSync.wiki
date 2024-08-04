@@ -10,15 +10,17 @@ GodotSteamSync gives you a set of nodes that make it easier for you to use the S
 
 # **Synchronizing Nodes**
 * **TransformSync**
-  > asdasdasd
+> _This synchronisation node synchronises the Transform. This node has an Interpolation feature._
 * **PropertySync**
-  > asdasdasd
-* **FuncSync**
-  > asdasdasd
+> _The PropertySync node synchronises any property you want. It also provides a simpler interpolation feature._
 * **RagDollSync**
-  > asdadad
+> _A node for synchronising RagDolls. It also supports simple interpolation._
 * **RigidBodySync**
-  > asdadad
+> _RigidBody Synchroniser is still **_not working_** fine. Synchronises Velocity and Angular Velocity. If you know the solution to the problem, you can contribute._
+* **FuncSync**
+> FuncSync is used for synchronising functions and runs in a local scene.
+* **CommandSync**
+> This works in a similar way to FuncSync, but this is a Singleton. It is used to run the functions inside CommandSync. This includes the scene change function.
 * **Voice**
-  > asdadad
+> It is used to receive sound from your microphone and send this data to other players.
 
