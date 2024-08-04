@@ -24,3 +24,4 @@ GodotSteamSync gives you a set of nodes that make it easier for you to use the S
 * **VoiceSync**
 > It is used to receive sound from your microphone and send this data to other players.
 
+[Getting Started](https://github.com/Radome-Studio/GodotSteamSync/wiki/Getting-Started)
