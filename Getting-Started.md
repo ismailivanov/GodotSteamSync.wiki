@@ -23,7 +23,7 @@ You must set your own player from the NetworkManager script.
 
 Inside the lobby script in the start button signal, you can set which scene the start button will go.
 
-You need to spawn players in the scene you will go to and determine who owns it. You can look at the test script in the example project.
+You need to spawn players in the scene you will go to and determine who owns it. You can look at the `test.gd` script in the example project.
 
 * **3D**
 ```gdscript
