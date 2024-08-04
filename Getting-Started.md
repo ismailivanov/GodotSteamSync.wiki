@@ -50,6 +50,7 @@ func _ready():
 		NetworkManager.GAME_STARTED = true
 
 ```
+These codes will spawn players in the lobby, on the scene, and whichever one spawns with your SteamID will be owned by you.
 
 ![image](https://github.com/user-attachments/assets/7b0831dd-1cc5-4030-ac7c-c1da44ff6cb5)
 
