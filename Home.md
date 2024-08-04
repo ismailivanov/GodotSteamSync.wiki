@@ -21,6 +21,6 @@ GodotSteamSync gives you a set of nodes that make it easier for you to use the S
 > FuncSync is used for synchronising functions and runs in a local scene.
 * **CommandSync**
 > This works in a similar way to FuncSync, but this is a Singleton. It is used to run the functions inside CommandSync. This includes the scene change function.
-* **Voice**
+* **VoiceSync**
 > It is used to receive sound from your microphone and send this data to other players.
 
