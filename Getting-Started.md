@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/866dde22-552a-4fa1-8fb3-8da966cbc2df)
 
-You must first download the [GodotSteam plugin](https://godotengine.org/asset-library/asset/2445) _NOT: !! This is for Godot 4.2 !!_.
+You must first download the [GodotSteam plugin](https://godotengine.org/asset-library/asset/2445) _NOTE: !! This is for Godot 4.2 !!_.
 
 ## Import GodotSteamSync to addon folder.
 ![image](https://github.com/user-attachments/assets/8e9a4306-4afa-4e03-a685-b151591a65e9)
