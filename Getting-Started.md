@@ -7,6 +7,10 @@ You must first download the [GodotSteam plugin](https://godotengine.org/asset-li
 ## Import GodotSteamSync to addon folder.
 ![image](https://github.com/user-attachments/assets/8e9a4306-4afa-4e03-a685-b151591a65e9)
 
+Don't forget to activate the plugin.
+![image](https://github.com/user-attachments/assets/55330824-19e2-4cf7-afe0-230fc2fb5c17)
+
+
 Restart the Project after downloading.
 
 ## Starting the game
