@@ -30,34 +30,15 @@ You must set your own player from the NetworkManager script.
 
 Inside the lobby script in the start button signal, you can set which scene the start button will go.
 
-You need to spawn players in the scene you will go to and determine who owns it. You can look at the `test.gd` script in the example project.
+You need to spawn players in the scene. For this we have the NetworkPlayerSpawner node. Just add yo your scene and select SpawnPos and Players Node.
 
-* **3D**
-```gdscript
-func _ready():
-	for player in NetworkManager.LOBBY_MEMBERS.size():
-		var instance_player : Node = NetworkManager.player.instantiate()
-		instance_player.name = str(NetworkManager.LOBBY_MEMBERS[player]["steam_id"])
-		instance_player.transform.origin = $SpawnPos.transform.origin + Vector3(player,0,0)
-		$Players.add_child(instance_player)
-		if instance_player.name == str(NetworkManager.STEAM_ID):
-			instance_player.make_owner()
-		NetworkManager.GAME_STARTED = true
-```
-* **2D**
-```gdscript
-func _ready():
-	for player in NetworkManager.LOBBY_MEMBERS.size():
-		var instance_player : Node = NetworkManager.player.instantiate()
-		instance_player.name = str(NetworkManager.LOBBY_MEMBERS[player]["steam_id"])
-		instance_player.global_position = $SpawnPos.global_position + Vector2(player,0)
-		$Players.add_child(instance_player)
-		if instance_player.name == str(NetworkManager.STEAM_ID):
-			instance_player.make_owner()
-		NetworkManager.GAME_STARTED = true
+![image](https://github.com/user-attachments/assets/78ac9f77-763d-49ac-acb0-e93d2d5fb40c)
 
-```
-These codes will spawn players in the lobby, on the scene, and whichever one spawns with your SteamID will be owned by you.
+
+![image](https://github.com/user-attachments/assets/b4ad5360-353f-4983-b850-2c11253cb2be)
+
+
+This will spawn players in the lobby, on the scene, and whichever one spawns with your SteamID will be owned by you.
 
 ![image](https://github.com/user-attachments/assets/7b0831dd-1cc5-4030-ac7c-c1da44ff6cb5)
 
