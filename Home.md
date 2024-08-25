@@ -23,5 +23,8 @@ GodotSteamSync gives you a set of nodes that make it easier for you to use the S
 > This works in a similar way to FuncSync, but this is a Singleton. It is used to run the functions inside CommandSync. This includes the scene change function.
 * **VoiceSync**
 > It is used to receive sound from your microphone and send this data to other players.
+* **NetworkPlayerSpawner**
+> NetworkPlayerSpawner allows you to spawn your characters with a single node.
+
 
 [Getting Started](https://github.com/Radome-Studio/GodotSteamSync/wiki/Getting-Started)
