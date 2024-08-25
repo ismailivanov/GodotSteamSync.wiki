@@ -7,6 +7,7 @@ GodotSteamSync gives you a set of nodes that make it easier for you to use the S
 * Synchronizing nodes
 * Scene Changer and Loading Screen
 * Voice System
+* NetworkPlayerSpawner
 
 # **Synchronizing Nodes**
 * **TransformSync**
