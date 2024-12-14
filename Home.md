@@ -17,7 +17,7 @@ GodotSteamSync gives you a set of nodes that make it easier for you to use the S
 * **RagDollSync**
 > _A node for synchronising RagDolls. It also supports simple interpolation._
 * **RigidBodySync**
-> _RigidBody Synchroniser is still **_not working_** fine. Synchronises Velocity and Angular Velocity. If you know the solution to the problem, you can contribute._
+> _A node for synchornizing RigidBodies._
 * **FuncSync**
 > FuncSync is used for synchronising functions and runs in a local scene.
 * **CommandSync**
